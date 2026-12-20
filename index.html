@@ -13,14 +13,16 @@
 <body>
 <div id="top"></div>
 <main id="main">
-<section class="hero"><div class="sun" aria-hidden="true"></div><div class="wrap"><span class="label">Ribeirão Preto · Brasil · Mundo</span><h1>Informação,<span>fiscalização</span>e cidadania.</h1><p class="lead">Notícia com fonte, cobrança com pergunta e um canal organizado para o povo fiscalizar a cidade.</p><div class="btns"><a class="btn red" href="denuncie.html">Enviar denúncia</a><a class="btn ghost" href="fiscaliza.html">Ser fiscalizador</a></div></div></section>
-<section class="s"><div class="wrap"><div class="shead"><span class="label">Programa</span><h2>Jornal Fora da Manchete</h2><p>Extensão do programa do YouTube: as notícias de Ribeirão, do Brasil e do mundo, comentadas e com a fonte de cada uma.</p></div><div id="edicoes" data-limit="1"></div><a class="btn" href="jornal.html">Ver todas as edições</a></div></section>
+<section class="hero dst"><div class="sun" aria-hidden="true"></div><div class="wrap" id="destaque"><noscript><h1>Fora do Expediente</h1></noscript></div></section>
+<section class="s"><div class="wrap"><div class="shead"><span class="label">Jornal</span><h2>Fora da Manchete</h2><p>As páginas do jornal, com a fonte de cada notícia. Toque na página para ler a matéria.</p></div><div class="thumbs" id="paginas" data-limit="4"></div><p style="margin-top:22px"><a class="btn" href="jornal.html">Ver o jornal completo</a></p></div></section>
+<section class="s"><div class="wrap"><div class="shead"><span class="label">Portal</span><h2>Últimas matérias</h2><p>Reportagens com fonte citada e espaço aberto para o outro lado.</p></div><div class="mats" id="materias" data-limit="3"></div><p style="margin-top:22px"><a class="btn" href="materias.html">Ver todas as matérias</a></p></div></section>
 <section class="s"><div class="wrap"><div class="shead"><span class="label">Arquivo</span><h2>Carrosséis e capas</h2><p>Os conteúdos do Instagram reunidos em um só lugar.</p></div><div class="thumbs" id="carrosseis" data-limit="6"></div></div></section>
-<section class="s"><div class="wrap"><div class="shead"><span class="label">Coletivo</span><h2>Fiscaliza Ribeirão</h2><p>Pessoas formadas para acompanhar a cidade, registrar o que está errado e enviar para apuração, de forma organizada.</p></div>
+<section class="s" id="coletivo" hidden><div class="wrap"><div class="shead"><span class="label">Coletivo</span><h2>Fiscaliza Ribeirão</h2><p>Pessoas formadas para acompanhar a cidade, registrar o que está errado e enviar para apuração, de forma organizada.</p></div>
 <ol class="steps"><li><b>Você envia</b>Texto, foto ou vídeo, anônimo ou identificado.</li><li><b>Nós triamos</b>Verificamos se há prova e do que se trata.</li><li><b>Apuramos</b>Buscamos documentos e ouvimos o outro lado.</li><li><b>Encaminhamos ou publicamos</b>Órgão competente, ou conteúdo com a fonte.</li></ol>
-<div class="btns"><a class="btn red" href="denuncie.html">Enviar denúncia</a><a class="btn ghost" href="fiscaliza.html#cadastro">Quero ser fiscalizador</a></div></div></section></main>
+<div class="btns"><a class="btn red" href="denuncie.html">Enviar denúncia</a><a class="btn ghost" href="fiscaliza.html#cadastro">Quero ser fiscalizador</a></div></div></section><section class="s"><div class="wrap"><div class="shead"><span class="label">Denuncie</span><h2>Viu algo errado? Mande pelo WhatsApp</h2><p>Mande texto, foto ou vídeo para o Fora do Expediente. A identidade de quem fala é preservada.</p></div><a class="btn red wa" href="#">Chamar no WhatsApp</a></div></section></main>
 <div id="foot"></div>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script>if(window.SITE&&window.SITE.endpoint){var c=document.getElementById("coletivo");if(c)c.hidden=false}</script>
 </body>
 </html>

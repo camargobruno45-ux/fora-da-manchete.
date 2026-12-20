@@ -191,6 +191,56 @@ DRAW.jcapa=function(P){
  label(ctx,P.st.handle,W-px,barY+30,{fam:O,wt:"600",size:32,fg:GOLD,align:"right"});
 };
 
+
+DRAW.jpagina=function(P){
+ var ctx=P.ctx,W=P.W,H=P.H,d=P.d,th=P.th,px=64;
+ bgfill(P);
+ label(ctx,d.edicao||"",px,56,{fam:O,wt:"600",size:28,fg:th.fg,ls:2});
+ label(ctx,d.data||"",W-px,56,{fam:O,wt:"600",size:28,fg:th.fg,align:"right",ls:2});
+ label(ctx,"JORNAL",px,126,{fam:O,wt:"600",size:26,fg:th.mut,ls:7});
+ var n=text(ctx,d.nome,{fam:A,upper:true,max:120,min:60,lh:1,maxW:W-2*px,maxH:130,x:px,y:192,fg:th.fg,hl:th.hl});
+ var y=192+n.h+12;
+ ctx.fillStyle=th.fg;ctx.fillRect(px,y,W-2*px,6);ctx.fillRect(px,y+11,W-2*px,2);y+=28;
+ if(d.frase){
+  var fw=label(ctx,d.frase,W/2,y,{fam:O,wt:"600",size:26,fg:th.fg,align:"center",upper:true,ls:2});
+  star(ctx,W/2-fw/2-34,y+15,15,GOLD);star(ctx,W/2+fw/2+34,y+15,15,GOLD);
+  y+=44;
+ }
+ ctx.fillStyle=th.fg;ctx.fillRect(px,y,W-2*px,3);y+=22;
+ if(d.editoria){var t=tag(P,d.editoria,px,y);y+=t.h+16}
+ var hh=text(ctx,d.manchete,{fam:A,max:92,min:48,lh:1.02,maxW:W-2*px,maxH:200,x:px,y:y,fg:th.fg,hl:th.hl});
+ y+=hh.h+12;
+ if(d.sub){var sb=text(ctx,d.sub,{fam:L,style:"italic",wt:"500",max:28,min:20,lh:1.3,maxW:W-2*px,maxH:84,x:px,y:y,fg:th.fg,hl:th.hl});y+=sb.h+14}
+ ctx.fillStyle=th.fg;ctx.fillRect(px,y,W-2*px,2);y+=16;
+ var barY=H-84,bot=barY-20,two=!!P.imgs.foto2;
+ var cw=(W-2*px-44)/2;
+ function credit(s,x,yy,w){if(s)text(ctx,s,{fam:I,style:"italic",wt:"500",size:18,lh:1.2,maxW:w,x:x,y:yy,fg:th.mut,hl:th.hl})}
+ if(two){
+  var ph=205;
+  photo(P,"foto",px,y,cw,ph);photo(P,"foto2",px+cw+44,y,cw,ph);
+  credit(d.credito,px,y+ph+4,cw);credit(d.credito2,px+cw+44,y+ph+4,cw);
+  y+=ph+32;
+  ctx.fillStyle=th.fg;ctx.fillRect(px+cw+21,y,2,bot-y);
+  text(ctx,d.texto,{fam:L,wt:"500",max:26,min:19,lh:1.36,maxW:cw,maxH:bot-y,x:px,y:y,fg:th.fg,hl:th.hl});
+  text(ctx,d.texto2,{fam:L,wt:"500",max:26,min:19,lh:1.36,maxW:cw,maxH:bot-y,x:px+cw+44,y:y,fg:th.fg,hl:th.hl});
+ }else{
+  ctx.fillStyle=th.fg;ctx.fillRect(px+cw+21,y,2,bot-y);
+  text(ctx,d.texto,{fam:L,wt:"500",max:28,min:18,lh:1.38,maxW:cw,maxH:bot-y,x:px,y:y,fg:th.fg,hl:th.hl});
+  var x2=px+cw+44,ph2=Math.min(260,(bot-y)*0.5),y2;
+  if(P.imgs.foto||!d.destaque){photo(P,"foto",x2,y,cw,ph2);credit(d.credito,x2,y+ph2+4,cw);y2=y+ph2+(d.credito?32:12)}
+  else{
+   ctx.fillStyle="#0B0B0B";ctx.fillRect(x2,y,cw,ph2);ctx.fillStyle=GOLD;ctx.fillRect(x2,y,8,ph2);
+   if(d.destaque_rot)label(ctx,d.destaque_rot,x2+32,y+22,{fam:O,wt:"600",size:22,fg:GOLD,upper:true,ls:3});
+   text(ctx,d.destaque,{fam:A,max:56,min:28,lh:1.08,maxW:cw-60,maxH:ph2-80,x:x2+32,y:y+58,fg:"#F3EEE3",hl:GOLD});
+   y2=y+ph2+18;
+  }
+  text(ctx,d.texto2,{fam:L,wt:"500",max:24,min:18,lh:1.36,maxW:cw,maxH:bot-y2,x:x2,y:y2,fg:th.fg,hl:th.hl});
+ }
+ ctx.fillStyle="#0B0B0B";ctx.fillRect(0,barY,W,84);
+ label(ctx,d.fonte?"Fonte: "+d.fonte:"",px,barY+27,{fam:I,wt:"600",size:22,fg:"#F3EEE3"});
+ label(ctx,P.st.handle,W-px,barY+24,{fam:O,wt:"600",size:30,fg:GOLD,align:"right"});
+};
+
 DRAW.jnoticia=function(P){
  var ctx=P.ctx,W=P.W,H=P.H,d=P.d,th=P.th,px=64,S=P.safe;
  bgfill(P);
@@ -317,6 +367,7 @@ var TYPES={
  noticia:{n:"Notícia",f:[T("editoria","Editoria","Ribeirão"),AR("titulo","Título","Título da notícia com *destaque*",HINT)].concat([AR("apoio","Linha de apoio","Uma frase que explica o essencial da notícia."),T("fonte","Fonte","")],FOTO)},
  jcapa:{n:"Capa",f:[T("nome","Nome do jornal","Fora da Manchete"),T("edicao","Edição","Nº 1"),T("data","Data",hoje()),T("frase","Frase entre as estrelas","Informação, fiscalização e cidadania"),AR("manchete","Manchete da capa","A manchete da semana com *destaque*",HINT),T("sub","Texto pequeno embaixo","Leia a edição completa nas próximas páginas."),T("rodape","Rodapé preto (esquerda)","EDIÇÃO SEMANAL")].concat(FOTO)},
  jnoticia:{n:"Notícia",f:[T("editoria","Editoria","Ribeirão"),AR("titulo","Título","Título da notícia",HINT),AR("texto","Texto","Resumo da notícia em poucas linhas. Cite o fato, o contexto e a fonte."),T("fonte","Fonte","")].concat(FOTO)},
+ jpagina:{n:"Página",f:[T("nome","Nome do jornal","Fora da Manchete"),T("edicao","Edição","Nº 1"),T("data","Data",hoje()),T("frase","Frase entre as estrelas","Informação, fiscalização e cidadania"),T("editoria","Editoria","Ribeirão Preto"),AR("manchete","Manchete","Manchete da *matéria*",HINT),AR("sub","Subtítulo","Uma frase que resume o fato."),AR("texto","Texto (coluna da esquerda)","Primeiro bloco do texto. Use uma linha em branco entre parágrafos."),AR("texto2","Texto (coluna da direita)","Segundo bloco do texto."),IMG("foto","Foto 1"),T("credito","Crédito da foto 1","Foto: "),IMG("foto2","Foto 2 (opcional: com duas fotos, o layout muda)"),T("credito2","Crédito da foto 2","Foto: "),T("fonte","Fonte (rodapé)",""),{k:"foco",l:"Enquadramento das fotos",t:"sel",opts:[["centro","Centro"],["topo","Topo"],["base","Base"]],def:"centro"},T("destaque_rot","Rótulo do destaque (usado sem foto)","Prazo informado"),AR("destaque","Destaque (usado sem foto)","Frase ou dado em *destaque*")]},
  jfim:{n:"Fim",f:[AR("chamada","Chamada final","Assista ao *programa* completo",HINT),AR("sub","Texto de apoio","Todo fato publicado cita a fonte.")]},
  frase:{n:"Frase",f:[AR("texto","Frase","A frase vai aqui, com uma palavra em *destaque*.",HINT),T("autor","Autor(a)",""),T("obra","Obra ou fonte (opcional)","")]},
  dado:{n:"Dado",f:[T("chamada","Chamada acima do número","Você sabia?"),T("numero","Número","42%"),AR("legenda","Legenda","o que esse número significa, em uma frase",HINT),T("fonte","Fonte","")]},
@@ -330,6 +381,7 @@ DRAW.cfim=DRAW.jfim;
 
 var TPL=[
  {id:"jornal",n:"Jornal Fora da Manchete",d:"capa, notícias e fim",grp:"Feed 1080×1350",W:1080,H:1350,multi:true,add:"jnoticia",slides:["jcapa","jnoticia","jnoticia","jfim"],logo:"tc",lsize:70,reserve:150},
+ {id:"jpagina",n:"Página de jornal",d:"manchete, duas colunas e fotos",grp:"Feed 1080×1350",W:1080,H:1350,slides:["jpagina"],logo:"tc",lsize:60,reserve:150},
  {id:"carrossel",n:"Carrossel",d:"capa, slides e fecho",grp:"Feed 1080×1350",W:1080,H:1350,multi:true,add:"cslide",slides:["ccapa","cslide","cslide","cfim"],logo:"br",lsize:100,reserve:150},
  {id:"noticia_feed",n:"Notícia",d:"foto, título e apoio",grp:"Feed 1080×1350",W:1080,H:1350,slides:["noticia"],variant:"feed",logo:"br",lsize:100},
  {id:"frase",n:"Frase e citação",d:"aspas grandes e autor",grp:"Feed 1080×1350",W:1080,H:1350,slides:["frase"],logo:"br",lsize:100},
