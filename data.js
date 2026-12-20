@@ -1,11 +1,12 @@
 // Edite este arquivo para atualizar o site: páginas do jornal, edições, matérias e carrosséis.
 window.SITE={
- instagram:"https://www.instagram.com/_foradoexpediente",
+ instagram:"https://www.instagram.com/canalforadoexpediente",
  youtube:"https://www.youtube.com/@canalforadoexpediente",
  whatsapp:"5516996159279",
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% na verba",n:"Nº 4",c:"Política",data:"2026-12-19",img:"assets/jornal/pagina-4-tarcisio-enchentes.jpg",l:"materia-tarcisio-enchentes.html",d:"Governador atribui alagamentos a problemas históricos de infraestrutura urbana, enquanto prefeituras cobram intervenções estaduais."},
   {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho",n:"Nº 3",c:"Trabalho e Direitos",data:"2026-12-19",img:"assets/jornal/pagina-3-brasilcenter.jpg",l:"materia-brasilcenter-escalas.html",d:"Trabalhadores relatam prejuízos com escalas rotativas e cobram esclarecimentos da empresa e do sindicato. A empresa foi procurada."},
   {t:"Terceirizados da Educação denunciam atraso no pagamento das férias",n:"Nº 2",c:"Educação",data:"2026-12-19",img:"assets/jornal/pagina-2-educacao.jpg",l:"materia-terceirizados-educacao.html",d:"Profissionais de apoio escolar contratados pela Soluções Serviços Terceirizados relatam que as férias não foram pagas no prazo anunciado."},
   {t:"Justiça nega prorrogação e famílias da Barragem Santa Tereza vivem incerteza",n:"Nº 1",c:"Habitação",data:"2026-12-19",img:"assets/jornal/pagina-1-barragem.jpg",l:"materia-barragem-santa-tereza.html",d:"O prazo de desocupação terminou em 18 de dezembro, e os moradores cobram a Prefeitura sobre auxílio e moradia definitiva."},
@@ -13,6 +14,9 @@ window.SITE={
  ],
  edicoes:[
   {titulo:"Edição de 19 de dezembro",data:"2026-12-19",video:"",secoes:{
+   "São Paulo":[
+    {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% no orçamento de combate às cheias",f:"Brasil 247; UOL; Metrópoles; Prefeitura de Suzano; Governo de SP",d:"Governador atribui inundações a problemas históricos de infraestrutura urbana, enquanto prefeituras cobram intervenções estaduais.",l:"materia-tarcisio-enchentes.html"}
+   ],
    "Ribeirão Preto":[
     {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho",f:"Relatos e registros internos; SINTETEL",d:"Trabalhadores relatam prejuízos com escalas rotativas e cobram esclarecimentos da empresa e do sindicato. A empresa foi procurada.",l:"materia-brasilcenter-escalas.html"},
     {t:"Terceirizados da Educação denunciam atraso no pagamento das férias",f:"ACidade ON; Tribuna Ribeirão; relato de trabalhadora",d:"Profissionais de apoio escolar contratados pela Soluções Serviços Terceirizados relatam que as férias não foram pagas no prazo anunciado.",l:"materia-terceirizados-educacao.html"},
@@ -22,6 +26,7 @@ window.SITE={
   }}
  ],
  materias:[
+  {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% no orçamento de combate às cheias",c:"Política",data:"2026-12-19",img:"assets/materias/tarcisio-enchentes.jpg",href:"materia-tarcisio-enchentes.html"},
   {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho em Ribeirão Preto",c:"Trabalho e Direitos",data:"2026-12-19",img:"assets/materias/brasilcenter-fachada.jpg",href:"materia-brasilcenter-escalas.html"},
   {t:"Terceirizados da Educação de Ribeirão Preto denunciam atraso no pagamento das férias",c:"Educação",data:"2026-12-19",img:"assets/materias/educacao-fila.jpg",href:"materia-terceirizados-educacao.html"},
   {t:"Justiça nega prorrogação e famílias da Barragem Santa Tereza vivem incerteza",c:"Habitação",data:"2026-12-19",img:"assets/materias/barragem-1.jpg",href:"materia-barragem-santa-tereza.html"},

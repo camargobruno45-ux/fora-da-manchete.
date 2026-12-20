@@ -3,7 +3,7 @@
 (function(){
 var C=window.CMS_CONFIG||{},S=window.SITE||(window.SITE={}),L=window.CMSLIB;
 var ok=!!(C.SUPABASE_URL&&C.SUPABASE_ANON_KEY);
-function api(p){return fetch(C.SUPABASE_URL+'/rest/v1/'+p,{headers:{apikey:C.SUPABASE_ANON_KEY,Authorization:'Bearer '+C.SUPABASE_ANON_KEY}}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
+function api(p){return fetch(C.SUPABASE_URL+'/rest/v1/'+p,{headers:(/^eyJ/.test(C.SUPABASE_ANON_KEY)?{apikey:C.SUPABASE_ANON_KEY,Authorization:'Bearer '+C.SUPABASE_ANON_KEY}:{apikey:C.SUPABASE_ANON_KEY})}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})}
 window.CMS={ok:ok,api:api};
 var base=Date.parse('2026-12-19T21:00:00-03:00');
 function prep(){

@@ -399,7 +399,7 @@ function drawFor(type,tpl){
 
 /* ---------- estado ---------- */
 var KEY="fde_studio_v1";
-var st={tpl:"jornal",bg:"papel",handle:"@_foradoexpediente",logo:{pos:"tc",ver:"sol",size:70},proj:{}};
+var st={tpl:"jornal",bg:"papel",handle:"@canalforadoexpediente",logo:{pos:"tc",ver:"sol",size:70},proj:{}};
 function newSlide(type){var d={};TYPES[type].f.forEach(function(f){if(f.t!=="img")d[f.k]=f.def});return {type:type,d:d,imgs:{}}}
 function projOf(id){
  if(!st.proj[id]){var t=tplById(id);st.proj[id]={idx:0,slides:t.slides.map(newSlide)}}
