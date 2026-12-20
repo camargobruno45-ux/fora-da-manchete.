@@ -57,7 +57,7 @@ function loginView(msg){
  app.innerHTML='<div class="login"><img src="assets/studio_logo_sol.png" width="64" height="64" alt=""><h1>Painel do jornal</h1><p class="hint">Acesso restrito à equipe do Fora do Expediente.</p><form id="lf" style="display:grid;gap:14px;margin-top:18px;max-width:none" novalidate><div class="fld" style="margin:0"><label for="le">E-mail</label><input id="le" type="email" autocomplete="username" inputmode="email" autocapitalize="none" required></div><div class="fld" style="margin:0"><label for="lp">Senha</label><input id="lp" type="password" autocomplete="current-password" required></div><p class="err" id="lerr">'+esc(msg||'')+'</p><button class="abtn red big" type="submit">Entrar</button></form></div>';
  $('#lf').onsubmit=function(e){e.preventDefault();var b=$('button',this);b.disabled=true;b.textContent='Entrando...';
   sb.auth.signInWithPassword({email:$('#le').value.trim(),password:$('#lp').value}).then(function(r){if(r.error){b.disabled=false;b.textContent='Entrar';$('#lerr').textContent=/invalid/i.test(r.error.message)?'E-mail ou senha incorretos.':errMsg(r.error);return}start()}).catch(function(e){b.disabled=false;b.textContent='Entrar';$('#lerr').textContent=errMsg(e)})}}
-function notAdminView(){app.innerHTML='<div class="login"><img src="assets/studio_logo_sol.png" width="64" alt=""><h1>Acesso não liberado</h1><p>Seu login funcionou, mas este usuário ainda não está na lista de administradores. Rode o passo 7 do arquivo <b>schema.sql</b> (veja o guia) e entre de novo.</p><p class="hint">'+esc(S.user.email||'')+'</p><button class="abtn" id="out2">Sair</button></div>';$('#out2').onclick=logout}
+function notAdminView(err){app.innerHTML='<div class="login"><img src="assets/studio_logo_sol.png" width="64" alt=""><h1>Acesso não liberado</h1><p>Seu login funcionou, mas este usuário ainda não está na lista de administradores. Rode o passo 7 do arquivo <b>schema.sql</b> (veja o guia) e entre de novo.</p>'+(err?'<p class="hint">Erro técnico: '+esc(err.message||String(err))+(err.code?' ('+esc(err.code)+')':'')+'. Se aparecer "permission denied", rode o passo 6b do schema.sql.</p>':'')+'<p class="hint">'+esc(S.user.email||'')+'</p><button class="abtn" id="out2">Sair</button></div>';$('#out2').onclick=logout}
 
 /* ---------- dados ---------- */
 function loadCats(){return sb.from('categorias').select('*').order('ordem',{ascending:true}).then(function(r){if(r.error)throw r.error;S.cats=r.data||[]})}
@@ -246,7 +246,7 @@ window.addEventListener('hashchange',function(){if(S.skip){S.skip=false;return}i
 function start(){
  sb.auth.getSession().then(function(r){var s=r.data&&r.data.session;if(!s){S.user=null;return loginView()}
   S.user=s.user;
-  sb.from('admins').select('user_id').eq('user_id',s.user.id).then(function(a){if(a.error||!(a.data||[]).length){S.admin=false;return notAdminView()}
+  sb.from('admins').select('user_id').eq('user_id',s.user.id).then(function(a){if(a.error||!(a.data||[]).length){S.admin=false;return notAdminView(a.error)}
    S.admin=true;loadCats().then(render).catch(function(e){app.innerHTML='<div class="login"><h1>Erro</h1><p>'+esc(errMsg(e))+'</p></div>'})})}).catch(function(e){loginView(errMsg(e))})}
 start();
 })();
