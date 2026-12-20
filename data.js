@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens",n:"Nº 5",c:"Trabalho e Direitos",data:"2026-12-20",img:"pagina-5-fgts.jpg",l:"materia-fgts-primeiro-emprego.html",d:"Congresso derrubou o veto ao programa de primeiro emprego: o depósito do FGTS de jovens de 18 a 29 anos cai até 75% nessa modalidade."},
   {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% na verba",n:"Nº 4",c:"Política",data:"2026-12-19",img:"pagina-4-tarcisio.jpg",l:"materia-tarcisio-enchentes.html",d:"Governador atribui alagamentos a problemas históricos de infraestrutura urbana, enquanto prefeituras cobram intervenções estaduais."},
   {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho",n:"Nº 3",c:"Trabalho e Direitos",data:"2026-12-19",img:"assets/jornal/pagina-3-brasilcenter.jpg",l:"materia-brasilcenter-escalas.html",d:"Trabalhadores relatam prejuízos com escalas rotativas e cobram esclarecimentos da empresa e do sindicato. A empresa foi procurada."},
   {t:"Terceirizados da Educação denunciam atraso no pagamento das férias",n:"Nº 2",c:"Educação",data:"2026-12-19",img:"assets/jornal/pagina-2-educacao.jpg",l:"materia-terceirizados-educacao.html",d:"Profissionais de apoio escolar contratados pela Soluções Serviços Terceirizados relatam que as férias não foram pagas no prazo anunciado."},
@@ -13,6 +14,11 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 20 de dezembro",data:"2026-12-20",video:"",secoes:{
+   "Congresso":[
+    {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens trabalhadores",f:"Congresso Nacional; Agência Senado; Agência Câmara; Presidência da República",d:"Congresso derrubou o veto ao programa de primeiro emprego: o depósito do FGTS de jovens de 18 a 29 anos cai até 75% nessa modalidade.",l:"materia-fgts-primeiro-emprego.html"}
+   ]
+  }},
   {titulo:"Edição de 19 de dezembro",data:"2026-12-19",video:"",secoes:{
    "São Paulo":[
     {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% no orçamento de combate às cheias",f:"Brasil 247; UOL; Metrópoles; Prefeitura de Suzano; Governo de SP",d:"Governador atribui inundações a problemas históricos de infraestrutura urbana, enquanto prefeituras cobram intervenções estaduais.",l:"materia-tarcisio-enchentes.html"}
@@ -26,6 +32,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens trabalhadores",c:"Trabalho e Direitos",data:"2026-12-20",img:"foto-fgts-baleia.jpg",href:"materia-fgts-primeiro-emprego.html"},
   {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% no orçamento de combate às cheias",c:"Política",data:"2026-12-19",img:"foto-tarcisio-enchentes.jpg",href:"materia-tarcisio-enchentes.html"},
   {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho em Ribeirão Preto",c:"Trabalho e Direitos",data:"2026-12-19",img:"assets/materias/brasilcenter-fachada.jpg",href:"materia-brasilcenter-escalas.html"},
   {t:"Terceirizados da Educação de Ribeirão Preto denunciam atraso no pagamento das férias",c:"Educação",data:"2026-12-19",img:"assets/materias/educacao-fila.jpg",href:"materia-terceirizados-educacao.html"},
