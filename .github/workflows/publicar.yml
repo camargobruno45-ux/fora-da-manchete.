@@ -1,0 +1,28 @@
+name: Gerar paginas das materias
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch: {}
+  push:
+    paths: ['config.js', 'lib.js', 'tools/**']
+permissions:
+  contents: write
+concurrency:
+  group: gerar-paginas
+  cancel-in-progress: false
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Gerar páginas
+        run: node tools/gerar.mjs
+      - name: Salvar mudanças
+        run: |
+          git config user.name "Fora do Expediente (automático)"
+          git config user.email "actions@users.noreply.github.com"
+          git add m sitemap.xml robots.txt
+          git diff --cached --quiet || (git commit -m "Atualiza páginas das matérias" && git push)
