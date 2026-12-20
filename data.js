@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",n:"Nº 6",c:"Política",data:"2026-12-20",img:"pagina-6-nikolas.jpg",l:"materia-nikolas-patrimonio.html",d:"Deputado federal passou de R$ 36,8 mil em bens declarados à Justiça Eleitoral em 2022 para quase R$ 3,9 milhões em 2026; parlamentar atribui crescimento a investimentos, atividades empresariais e financiamento imobiliário."},
   {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens",n:"Nº 5",c:"Trabalho e Direitos",data:"2026-12-20",img:"pagina-5-fgts.jpg",l:"materia-fgts-primeiro-emprego.html",d:"Congresso derrubou o veto ao programa de primeiro emprego: o depósito do FGTS de jovens de 18 a 29 anos cai até 75% nessa modalidade."},
   {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% na verba",n:"Nº 4",c:"Política",data:"2026-12-19",img:"pagina-4-tarcisio.jpg",l:"materia-tarcisio-enchentes.html",d:"Governador atribui alagamentos a problemas históricos de infraestrutura urbana, enquanto prefeituras cobram intervenções estaduais."},
   {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho",n:"Nº 3",c:"Trabalho e Direitos",data:"2026-12-19",img:"assets/jornal/pagina-3-brasilcenter.jpg",l:"materia-brasilcenter-escalas.html",d:"Trabalhadores relatam prejuízos com escalas rotativas e cobram esclarecimentos da empresa e do sindicato. A empresa foi procurada."},
@@ -16,6 +17,7 @@ window.SITE={
  edicoes:[
   {titulo:"Edição de 20 de dezembro",data:"2026-12-20",video:"",secoes:{
    "Congresso":[
+    {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",f:"TSE; Câmara dos Deputados; UOL; Estado de Minas; InfoMoney; Correio Braziliense",d:"Deputado passou de R$ 36,8 mil em bens declarados em 2022 para quase R$ 3,9 milhões em 2026. Veja o que dizem os dados e a explicação dele.",l:"materia-nikolas-patrimonio.html"},
     {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens trabalhadores",f:"Congresso Nacional; Agência Senado; Agência Câmara; Presidência da República",d:"Congresso derrubou o veto ao programa de primeiro emprego: o depósito do FGTS de jovens de 18 a 29 anos cai até 75% nessa modalidade.",l:"materia-fgts-primeiro-emprego.html"}
    ]
   }},
@@ -32,6 +34,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",c:"Política",data:"2026-12-20",img:"foto-nikolas-patrimonio.jpg",href:"materia-nikolas-patrimonio.html"},
    {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens trabalhadores",c:"Trabalho e Direitos",data:"2026-12-20",img:"foto-fgts-baleia.jpg",href:"materia-fgts-primeiro-emprego.html"},
   {t:"Tarcísio diz não saber como resolver enchentes em SP após redução de 56,8% no orçamento de combate às cheias",c:"Política",data:"2026-12-19",img:"foto-tarcisio-enchentes.jpg",href:"materia-tarcisio-enchentes.html"},
   {t:"Funcionários da BrasilCenter denunciam mudanças nas escalas de trabalho em Ribeirão Preto",c:"Trabalho e Direitos",data:"2026-12-19",img:"assets/materias/brasilcenter-fachada.jpg",href:"materia-brasilcenter-escalas.html"},
