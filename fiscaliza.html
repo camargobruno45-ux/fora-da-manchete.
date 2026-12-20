@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Fiscaliza Ribeirão</title>
+<meta name="description" content="Coletivo de fiscalizadores de Ribeirão Preto.">
+<meta name="claude:search" content="Site do canal Fora do Expediente, de Ribeirão Preto: jornal Fora da Manchete, arquivo de carrosséis, coletivo Fiscaliza Ribeirão e canal de denúncia anônima ou identificada com texto, foto e vídeo. Vermelho, preto e dourado com sol nascente. Parecido com o site de um coletivo político de uma página.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&family=Oswald:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top"></div>
+<main id="main"><section class="s"><div class="wrap"><div class="shead"><span class="label">Coletivo</span><h2>Fiscaliza Ribeirão</h2><p>Toda vez que alguém quer denunciar uma irregularidade, precisa saber a quem procurar. O coletivo é esse caminho: pessoas formadas para fiscalizar, registrar e apurar com método.</p></div>
+<div class="grid g3"><div class="card"><h3>Formação</h3><p>Como pedir informação à Prefeitura (Lei de Acesso), ler orçamento, licitação e Diário Oficial, e acompanhar contratos.</p></div><div class="card"><h3>Registro de campo</h3><p>Como fotografar e filmar um problema com data, local e contexto, sem se expor a risco.</p></div><div class="card"><h3>Ética e segurança</h3><p>Proteção de quem denuncia, respeito ao contraditório e o que não se publica.</p></div></div></div></section>
+<section class="s" id="regimento"><div class="wrap"><div class="shead"><span class="label">Regras do coletivo</span><h2>Regimento</h2><p class="note"><span class="tag">Rascunho</span>Texto-base para vocês revisarem e aprovarem antes de publicar.</p></div><ol class="rules"><li>Fiscalizador registra fatos. Não acusa pessoas sem prova.</li><li>Toda informação é verificada antes de publicar. Denúncia recebida não é fato apurado.</li><li>O outro lado é sempre procurado e tem direito de resposta.</li><li>A identidade de quem pede sigilo não é repassada a ninguém sem autorização escrita.</li><li>Não se invade propriedade, não se grava onde há proibição legal e não se expõe criança ou vítima.</li><li>Fotos e vídeos têm data e local anotados, e o arquivo original é guardado.</li><li>O coletivo não aceita dinheiro de quem é alvo de apuração.</li><li>Erros são corrigidos de forma visível.</li></ol></div></section>
+<section class="s" id="cadastro"><div class="wrap"><div class="shead"><span class="label">Entre</span><h2>Quero ser fiscalizador</h2><p>Preencha o cadastro. Entramos em contato para a próxima turma de formação.</p></div>
+<form id="f-fiscal" novalidate><div><label for="fn">Nome</label><input id="fn" name="nome" type="text" required autocomplete="name"></div><div><label for="fw">WhatsApp</label><input id="fw" name="whatsapp" type="tel" required autocomplete="tel"></div><div><label for="fb">Bairro</label><input id="fb" name="bairro" type="text" required></div><div><label for="fm">Por que você quer fiscalizar a cidade?</label><textarea id="fm" name="motivacao" required></textarea></div><label class="choice"><input type="checkbox" name="aceite" required><span><b>Concordo com o regimento</b><small>E autorizo o contato pelo WhatsApp informado.</small></span></label><p class="err" id="f-fiscal-err" role="alert"></p><button class="btn red" type="submit">Enviar cadastro</button></form>
+<div class="ok" id="f-fiscal-ok" hidden><h3>Cadastro recebido</h3><p>Vamos entrar em contato.</p><p class="demo" hidden><small>Modo demonstração: nada foi enviado. Configure o endereço de recebimento em data.js.</small></p><code hidden></code></div></div></section></main>
+<div id="foot"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

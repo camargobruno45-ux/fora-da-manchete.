@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Estúdio · Fora do Expediente</title>
+<meta name="description" content="Gerador de artes do Fora do Expediente.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;1,500&family=Oswald:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body data-page="studio.html">
+<div id="top"></div>
+<main id="main" class="studio">
+<div class="wrap">
+ <div class="shead"><span class="label">Área restrita</span><h2>Estúdio de artes</h2><p>Escolha o modelo, preencha os campos e baixe a arte pronta. O texto fica salvo neste aparelho; as fotos não.</p></div>
+ <div class="grid-s">
+  <section class="prev" aria-label="Pré-visualização">
+   <div class="pbar"><b id="tname"></b><button type="button" class="mini" id="reset">Voltar ao exemplo</button></div>
+   <div class="cwrap" id="cwrap"><canvas id="cv" width="1080" height="1350"></canvas></div>
+   <p class="small" id="alphanote">Modelo com área transparente: a PNG exportada deixa o espaço do vídeo vazio, para você colocar por cima do vídeo no editor.</p>
+   <div class="btns"><button type="button" class="btn red" id="dl">Baixar PNG</button><button type="button" class="btn ghost" id="dlzip">Baixar todos (.zip)</button></div>
+  </section>
+  <section class="ctrl">
+   <div class="blk"><h3 class="bt">Modelo</h3><div id="tpls"></div></div>
+   <div class="blk"><h3 class="bt">Slides</h3><div id="slidebar"></div></div>
+   <div class="blk"><h3 class="bt">Texto</h3><div id="fields"></div></div>
+   <div class="blk"><h3 class="bt">Estilo</h3>
+    <div class="fld"><label>Fundo</label><div class="segs" id="bgs"></div></div>
+    <div class="fld"><label>Logo · posição</label><div class="pgrid" id="lpos"></div><button type="button" class="seg" id="lnone">Sem logo</button></div>
+    <div class="fld"><label>Logo · versão</label><div class="segs" id="lver"></div></div>
+    <div class="fld"><label for="lsize">Logo · tamanho</label><input type="range" id="lsize" min="40" max="160" step="5" value="100"></div>
+    <div class="fld"><label for="handle">Perfil no rodapé</label><input type="text" id="handle" autocomplete="off"></div>
+   </div>
+  </section>
+ </div>
+</div>
+</main>
+<div id="foot"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="studio.js"></script>
+</body>
+</html>

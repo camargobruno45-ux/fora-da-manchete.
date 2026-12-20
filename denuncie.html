@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Denuncie ao Fora do Expediente</title>
+<meta name="description" content="Canal de denúncia anônima ou identificada.">
+<meta name="claude:search" content="Site do canal Fora do Expediente, de Ribeirão Preto: jornal Fora da Manchete, arquivo de carrosséis, coletivo Fiscaliza Ribeirão e canal de denúncia anônima ou identificada com texto, foto e vídeo. Vermelho, preto e dourado com sol nascente. Parecido com o site de um coletivo político de uma página.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&family=Oswald:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top"></div>
+<main id="main"><section class="s"><div class="wrap"><div class="shead"><span class="label">Canal do coletivo</span><h2>Denuncie</h2><p>Viu algo errado na cidade? Conte aqui, com texto, foto ou vídeo. Você escolhe se se identifica.</p></div>
+<p class="note"><b>Antes de enviar.</b> Não conseguimos garantir anonimato absoluto. Fotos e vídeos podem trazer dados do aparelho e do local. Nas fotos, apagamos esses dados antes do envio; nos vídeos, não. Não envie nada que o identifique se quiser ficar anônimo. Uma denúncia recebida ainda não é um fato apurado: ela passa por triagem antes de qualquer publicação.</p>
+<form id="f-denuncia" novalidate>
+<fieldset><legend>Como você quer enviar</legend><label class="choice"><input type="radio" name="modo" value="anonimo" checked><span><b>Anônimo</b><small>Sem nome nem contato. Não conseguimos responder.</small></span></label><label class="choice"><input type="radio" name="modo" value="identificado"><span><b>Identificado</b><small>Seu nome e contato ficam restritos ao coletivo, salvo autorização sua.</small></span></label>
+<div class="ident" hidden><div><label for="dn">Nome</label><input id="dn" name="nome" type="text" autocomplete="name"></div><br><div><label for="dc">WhatsApp ou e-mail</label><input id="dc" name="contato" type="text"></div></div></fieldset>
+<fieldset><legend>O que aconteceu</legend><div><label for="da">Assunto</label><select id="da" name="assunto" required><option value="">Escolha</option><option>Obra ou serviço público parado</option><option>Saúde</option><option>Educação</option><option>Água e saneamento</option><option>Limpeza e zeladoria</option><option>Contratos e licitações</option><option>Servidor ou nomeação</option><option>Outro</option></select></div><br><div><label for="dl">Onde (bairro, rua ou órgão)</label><input id="dl" name="local" type="text" required></div><br><div><label for="dd">Quando</label><input id="dd" name="data" type="date"></div><br><div><label for="dt">Descreva o que você viu</label><textarea id="dt" name="descricao" required></textarea><p class="hint">Diga o que viu, quando e onde. Evite acusar pessoas sem prova.</p></div></fieldset>
+<fieldset><legend>Provas</legend><div><label for="dp">Fotos, vídeos ou documentos (opcional)</label><input id="dp" name="arquivos" type="file" accept="image/*,video/*,.pdf" multiple><p class="hint">Até 5 arquivos. Fotos têm os dados de localização do aparelho removidos antes do envio.</p><ul class="files" aria-live="polite"></ul></div></fieldset>
+<label class="choice"><input type="checkbox" name="aceite" required><span><b>Confirmo que as informações são verdadeiras</b><small>E concordo com o tratamento dos dados conforme a LGPD, apenas para apuração.</small></span></label>
+<p class="err" id="f-denuncia-err" role="alert"></p><button class="btn red" type="submit">Enviar denúncia</button></form>
+<div class="ok" id="f-denuncia-ok" hidden><h3>Denúncia recebida</h3><p>Guarde este protocolo. Sem ele não conseguimos localizar o seu caso, principalmente se você enviou como anônimo.</p><code></code><p class="demo" hidden><small>Modo demonstração: nada foi enviado. Configure o endereço de recebimento em data.js.</small></p></div></div></section></main>
+<div id="foot"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

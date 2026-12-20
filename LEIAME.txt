@@ -1,0 +1,30 @@
+SITE FORA DO EXPEDIENTE - COMO PUBLICAR E EDITAR
+
+1) PUBLICAR NO GITHUB PAGES
+- Crie um repositorio no GitHub (ex.: foradoexpediente.github.io, ou qualquer nome).
+- Envie todos os arquivos desta pasta para a raiz do repositorio.
+- Em Settings > Pages, escolha a branch principal e a pasta "/ (root)".
+- O site fica em https://SEU-USUARIO.github.io/ (ou no dominio proprio, em Settings > Pages > Custom domain).
+
+2) ATUALIZAR CONTEUDO
+- Edicoes do jornal e carrosseis: edite o arquivo data.js.
+- Imagens novas: coloque na pasta capas/ e referencie em data.js.
+- Cores e fontes: topo do arquivo style.css.
+
+3) ATIVAR O RECEBIMENTO DE DENUNCIAS (obrigatorio antes de divulgar)
+- Hoje o formulario esta em MODO DEMONSTRACAO: nada e enviado.
+- Para funcionar, o formulario precisa enviar os dados para um servico de recebimento.
+  Opcoes: Supabase (armazenamento de arquivos, gratuito para comecar), Formspree/Web3Forms (e-mail com anexos, planos pagos para arquivos grandes) ou um Google Apps Script.
+- Cole o endereco recebido em data.js, no campo "endpoint". O site envia os campos e os arquivos por POST.
+- Defina quem acessa as denuncias, por quanto tempo guarda e onde, e publique um aviso de privacidade (LGPD).
+
+4) PONTOS A REVISAR ANTES DE PUBLICAR
+- Regimento (fiscaliza.html) esta em rascunho.
+- A edicao do jornal em data.js e um exemplo.
+- Troque a logo em assets/logo.png quando a nova identidade ficar pronta.
+
+ESTÚDIO (studio.html)
+- Gerador de artes que roda inteiro no navegador (sem servidor). Modelos: Jornal Fora da Manchete, Carrossel, Notícia (feed/story/Reels), Frase, Dado, Evento, Capa de Reels.
+- Texto fica salvo no aparelho (localStorage); fotos não. Baixa PNG ou ZIP com todos os slides.
+- A página não aparece no menu e tem noindex, mas AINDA NÃO TEM LOGIN: quem souber o endereço abre. O login real (Supabase) é a próxima etapa.
+- Para trocar o logo das artes: substitua assets/studio_logo_circulo.png e assets/studio_logo_horizontal.png.
