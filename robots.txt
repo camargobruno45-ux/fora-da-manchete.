@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin.html
+Disallow: /studio.html
+Sitemap: https://camargobruno45-ux.github.io/fora-da-manchete./sitemap.xml
