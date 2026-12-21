@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",n:"Nº 9",c:"Cidade",data:"2026-12-21",img:"pagina-9-raya.jpg",l:"materia-parque-raya-fechado.html",d:"Localizado na zona Sul da cidade, o espaço tem previsão de reabertura às 17h. A programação poderá ser alterada em caso de chuva."},
   {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",n:"Nº 8",c:"Educação",data:"2026-12-21",img:"pagina-8-trancas.jpg",l:"materia-trancas-medicina-bolivia.html",d:"Episódio de solidariedade expõe barreiras no acesso à educação e provoca debate sobre discriminação, identidade cultural e respeito à dignidade dos estudantes."},
   {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",n:"Nº 7",c:"Análise política",data:"2026-12-20",img:"pagina-7-municipios.jpg",l:"materia-municipios-65mil.html",d:"Derrubada do veto de Lula permite que cidades com até 65 mil habitantes recebam novos recursos públicos sem comprovar a prestação de contas de repasses anteriores."},
   {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",n:"Nº 6",c:"Política",data:"2026-12-20",img:"pagina-6-nikolas.jpg",l:"materia-nikolas-patrimonio.html",d:"Deputado federal passou de R$ 36,8 mil em bens declarados à Justiça Eleitoral em 2022 para quase R$ 3,9 milhões em 2026; parlamentar atribui crescimento a investimentos, atividades empresariais e financiamento imobiliário."},
@@ -17,6 +18,11 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 21 de dezembro",data:"2026-12-21",video:"",secoes:{
+   "Ribeirão Preto":[
+    {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",f:"Prefeitura de Ribeirão Preto",d:"Parque Luís Carlos Raya fecha nesta segunda (21) para manutenção e roçada, com reabertura prevista às 17h. Se chover, os serviços serão adiados.",l:"materia-parque-raya-fechado.html"}
+   ]
+  }},
   {titulo:"Edição de 20 de dezembro",data:"2026-12-20",video:"",secoes:{
    "Mundo":[
     {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",f:"Red Uno de Bolivia; Rádio Panamericana",d:"Candidata a Medicina na UMSA, em La Paz, precisou desfazer as tranças para entrar na prova e foi ajudada por outras mães. O caso abre debate sobre discriminação.",l:"materia-trancas-medicina-bolivia.html"}
@@ -40,6 +46,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",c:"Cidade",data:"2026-12-21",img:"foto-parque-raya.jpg",href:"materia-parque-raya-fechado.html"},
    {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",c:"Educação",data:"2026-12-21",img:"foto-trancas-umsa.jpg",href:"materia-trancas-medicina-bolivia.html"},
    {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",c:"Política",data:"2026-12-20",img:"foto-mun-plen.jpg",href:"materia-municipios-65mil.html"},
    {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",c:"Política",data:"2026-12-20",img:"foto-nikolas-patrimonio.jpg",href:"materia-nikolas-patrimonio.html"},
