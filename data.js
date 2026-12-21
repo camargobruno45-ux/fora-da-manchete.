@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Compra emergencial de R$ 735 mil em seringas e agulhas da gestão Ricardo Silva vai parar no Tribunal de Contas",n:"Nº 13",c:"Ribeirão Preto",data:"2026-12-21",img:"pagina-13-seringas.jpg",l:"materia-seringas-tce.html",d:"Documentos oficiais da Prefeitura de Ribeirão Preto apresentam divergências nos quantitativos e levantam questionamentos sobre o planejamento da Secretaria Municipal de Saúde."},
   {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo",n:"Nº 12",c:"Política",data:"2026-12-21",img:"pagina-12-emendas.jpg",l:"materia-emendas-pix-festas.html",d:"Recursos públicos financiam cachês de artistas e estruturas de eventos, enquanto órgãos de fiscalização apontam fragilidades no controle das emendas parlamentares."},
   {t:"Agentes de trânsito ameaçam greve no Natal por melhores condições de trabalho",n:"Nº 11",c:"Trabalho e Direitos",data:"2026-12-21",img:"pagina-11-agentes.jpg",l:"materia-agentes-transito-greve.html",d:"Trabalhadores da RP Mobi reivindicam a implantação da escala 5x2, com dois dias de descanso semanal, sem alteração da carga horária de 36 horas."},
   {t:"Bambas: rumo aos 100 anos de história e resistência",n:"Nº 10",c:"Cultura e Memória",data:"2026-12-21",img:"pagina-10-bambas.jpg",l:"materia-bambas-100-anos.html",d:"Uma das escolas de samba mais antigas do Brasil completa um século de existência em março de 2027, com uma programação dedicada à ancestralidade, à memória e à valorização da cultura popular."},
@@ -29,6 +30,7 @@ window.SITE={
     {t:"Rumo aos 100 anos, Bambas celebram sua história com oficinas gratuitas e concursos culturais em Ribeirão Preto",f:"G.R.E.S. Bambas",d:"Fundado em 1927, o G.R.E.S. Bambas celebra o centenário com oficinas gratuitas de percussão, capoeira e adereços e concursos de rainha de bateria e samba-enredo.",l:"materia-bambas-100-anos.html"}
    ],
    "Ribeirão Preto":[
+    {t:"Compra emergencial de R$ 735 mil em seringas e agulhas da gestão Ricardo Silva vai parar no Tribunal de Contas",f:"Processo PMRP 2026/156692; TCE-SP",d:"Dispensa Eletrônica nº 144/2026 prevê R$ 735.430 em seringas e agulhas e é alvo de representação no TCE-SP. Não há comprovação de fraude ou superfaturamento.",l:"materia-seringas-tce.html"},
     {t:"Agentes de trânsito de Ribeirão Preto ameaçam entrar em greve no Natal por melhores condições de trabalho",f:"Tribuna Ribeirão",d:"Agentes de trânsito e fiscalização da RP Mobi podem entrar em greve na sexta (25). Categoria pede escala 5x2 e faz assembleia nesta segunda (21).",l:"materia-agentes-transito-greve.html"},
     {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",f:"Prefeitura de Ribeirão Preto",d:"Parque Luís Carlos Raya fecha nesta segunda (21) para manutenção e roçada, com reabertura prevista às 17h. Se chover, os serviços serão adiados.",l:"materia-parque-raya-fechado.html"}
    ]
@@ -56,6 +58,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Compra emergencial de R$ 735 mil em seringas e agulhas da gestão Ricardo Silva vai parar no Tribunal de Contas",c:"Ribeirão Preto",data:"2026-12-21",img:"foto-seringas-prefeito.jpg",href:"materia-seringas-tce.html"},
    {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo em meio a alertas do TCU",c:"Política",data:"2026-12-21",img:"foto-emendas-congresso.jpg",href:"materia-emendas-pix-festas.html"},
    {t:"Agentes de trânsito de Ribeirão Preto ameaçam entrar em greve no Natal por melhores condições de trabalho",c:"Trabalho e Direitos",data:"2026-12-21",img:"foto-agentes-transito-rpmobi.jpg",href:"materia-agentes-transito-greve.html"},
    {t:"Rumo aos 100 anos, Bambas celebram sua história com oficinas gratuitas e concursos culturais em Ribeirão Preto",c:"Cultura e Memória",data:"2026-12-21",img:"foto-bambas-grupo.jpg",href:"materia-bambas-100-anos.html"},
