@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Bambas: rumo aos 100 anos de história e resistência",n:"Nº 10",c:"Cultura e Memória",data:"2026-12-21",img:"pagina-10-bambas.jpg",l:"materia-bambas-100-anos.html",d:"Uma das escolas de samba mais antigas do Brasil completa um século de existência em março de 2027, com uma programação dedicada à ancestralidade, à memória e à valorização da cultura popular."},
   {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",n:"Nº 9",c:"Cidade",data:"2026-12-21",img:"pagina-9-raya.jpg",l:"materia-parque-raya-fechado.html",d:"Localizado na zona Sul da cidade, o espaço tem previsão de reabertura às 17h. A programação poderá ser alterada em caso de chuva."},
   {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",n:"Nº 8",c:"Educação",data:"2026-12-21",img:"pagina-8-trancas.jpg",l:"materia-trancas-medicina-bolivia.html",d:"Episódio de solidariedade expõe barreiras no acesso à educação e provoca debate sobre discriminação, identidade cultural e respeito à dignidade dos estudantes."},
   {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",n:"Nº 7",c:"Análise política",data:"2026-12-20",img:"pagina-7-municipios.jpg",l:"materia-municipios-65mil.html",d:"Derrubada do veto de Lula permite que cidades com até 65 mil habitantes recebam novos recursos públicos sem comprovar a prestação de contas de repasses anteriores."},
@@ -19,6 +20,9 @@ window.SITE={
  ],
  edicoes:[
   {titulo:"Edição de 21 de dezembro",data:"2026-12-21",video:"",secoes:{
+   "Cultura":[
+    {t:"Rumo aos 100 anos, Bambas celebram sua história com oficinas gratuitas e concursos culturais em Ribeirão Preto",f:"G.R.E.S. Bambas",d:"Fundado em 1927, o G.R.E.S. Bambas celebra o centenário com oficinas gratuitas de percussão, capoeira e adereços e concursos de rainha de bateria e samba-enredo.",l:"materia-bambas-100-anos.html"}
+   ],
    "Ribeirão Preto":[
     {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",f:"Prefeitura de Ribeirão Preto",d:"Parque Luís Carlos Raya fecha nesta segunda (21) para manutenção e roçada, com reabertura prevista às 17h. Se chover, os serviços serão adiados.",l:"materia-parque-raya-fechado.html"}
    ]
@@ -46,6 +50,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Rumo aos 100 anos, Bambas celebram sua história com oficinas gratuitas e concursos culturais em Ribeirão Preto",c:"Cultura e Memória",data:"2026-12-21",img:"foto-bambas-grupo.jpg",href:"materia-bambas-100-anos.html"},
    {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",c:"Cidade",data:"2026-12-21",img:"foto-parque-raya.jpg",href:"materia-parque-raya-fechado.html"},
    {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",c:"Educação",data:"2026-12-21",img:"foto-trancas-umsa.jpg",href:"materia-trancas-medicina-bolivia.html"},
    {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",c:"Política",data:"2026-12-20",img:"foto-mun-plen.jpg",href:"materia-municipios-65mil.html"},
