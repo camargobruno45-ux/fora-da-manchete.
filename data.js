@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo",n:"Nº 12",c:"Política",data:"2026-12-21",img:"pagina-12-emendas.jpg",l:"materia-emendas-pix-festas.html",d:"Recursos públicos financiam cachês de artistas e estruturas de eventos, enquanto órgãos de fiscalização apontam fragilidades no controle das emendas parlamentares."},
   {t:"Agentes de trânsito ameaçam greve no Natal por melhores condições de trabalho",n:"Nº 11",c:"Trabalho e Direitos",data:"2026-12-21",img:"pagina-11-agentes.jpg",l:"materia-agentes-transito-greve.html",d:"Trabalhadores da RP Mobi reivindicam a implantação da escala 5x2, com dois dias de descanso semanal, sem alteração da carga horária de 36 horas."},
   {t:"Bambas: rumo aos 100 anos de história e resistência",n:"Nº 10",c:"Cultura e Memória",data:"2026-12-21",img:"pagina-10-bambas.jpg",l:"materia-bambas-100-anos.html",d:"Uma das escolas de samba mais antigas do Brasil completa um século de existência em março de 2027, com uma programação dedicada à ancestralidade, à memória e à valorização da cultura popular."},
   {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",n:"Nº 9",c:"Cidade",data:"2026-12-21",img:"pagina-9-raya.jpg",l:"materia-parque-raya-fechado.html",d:"Localizado na zona Sul da cidade, o espaço tem previsão de reabertura às 17h. A programação poderá ser alterada em caso de chuva."},
@@ -21,6 +22,9 @@ window.SITE={
  ],
  edicoes:[
   {titulo:"Edição de 21 de dezembro",data:"2026-12-21",video:"",secoes:{
+   "Congresso":[
+    {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo em meio a alertas do TCU",f:"Folha de S.Paulo; TCU; Transferegov",d:"Levantamento da Folha mostra R$ 8,1 milhões em emendas Pix para festas de Natal e Réveillon em 2026. TCU já apontou irregularidades em auditorias de anos anteriores.",l:"materia-emendas-pix-festas.html"}
+   ],
    "Cultura":[
     {t:"Rumo aos 100 anos, Bambas celebram sua história com oficinas gratuitas e concursos culturais em Ribeirão Preto",f:"G.R.E.S. Bambas",d:"Fundado em 1927, o G.R.E.S. Bambas celebra o centenário com oficinas gratuitas de percussão, capoeira e adereços e concursos de rainha de bateria e samba-enredo.",l:"materia-bambas-100-anos.html"}
    ],
@@ -52,6 +56,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo em meio a alertas do TCU",c:"Política",data:"2026-12-21",img:"foto-emendas-congresso.jpg",href:"materia-emendas-pix-festas.html"},
    {t:"Agentes de trânsito de Ribeirão Preto ameaçam entrar em greve no Natal por melhores condições de trabalho",c:"Trabalho e Direitos",data:"2026-12-21",img:"foto-agentes-transito-rpmobi.jpg",href:"materia-agentes-transito-greve.html"},
    {t:"Rumo aos 100 anos, Bambas celebram sua história com oficinas gratuitas e concursos culturais em Ribeirão Preto",c:"Cultura e Memória",data:"2026-12-21",img:"foto-bambas-grupo.jpg",href:"materia-bambas-100-anos.html"},
    {t:"Parque Raya ficará fechado nesta segunda-feira (21) para manutenção em Ribeirão Preto",c:"Cidade",data:"2026-12-21",img:"foto-parque-raya.jpg",href:"materia-parque-raya-fechado.html"},
