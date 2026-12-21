@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",n:"Nº 8",c:"Educação",data:"2026-12-21",img:"pagina-8-trancas.jpg",l:"materia-trancas-medicina-bolivia.html",d:"Episódio de solidariedade expõe barreiras no acesso à educação e provoca debate sobre discriminação, identidade cultural e respeito à dignidade dos estudantes."},
   {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",n:"Nº 7",c:"Análise política",data:"2026-12-20",img:"pagina-7-municipios.jpg",l:"materia-municipios-65mil.html",d:"Derrubada do veto de Lula permite que cidades com até 65 mil habitantes recebam novos recursos públicos sem comprovar a prestação de contas de repasses anteriores."},
   {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",n:"Nº 6",c:"Política",data:"2026-12-20",img:"pagina-6-nikolas.jpg",l:"materia-nikolas-patrimonio.html",d:"Deputado federal passou de R$ 36,8 mil em bens declarados à Justiça Eleitoral em 2022 para quase R$ 3,9 milhões em 2026; parlamentar atribui crescimento a investimentos, atividades empresariais e financiamento imobiliário."},
   {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens",n:"Nº 5",c:"Trabalho e Direitos",data:"2026-12-20",img:"pagina-5-fgts.jpg",l:"materia-fgts-primeiro-emprego.html",d:"Congresso derrubou o veto ao programa de primeiro emprego: o depósito do FGTS de jovens de 18 a 29 anos cai até 75% nessa modalidade."},
@@ -17,6 +18,9 @@ window.SITE={
  ],
  edicoes:[
   {titulo:"Edição de 20 de dezembro",data:"2026-12-20",video:"",secoes:{
+   "Mundo":[
+    {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",f:"Red Uno de Bolivia; Rádio Panamericana",d:"Candidata a Medicina na UMSA, em La Paz, precisou desfazer as tranças para entrar na prova e foi ajudada por outras mães. O caso abre debate sobre discriminação.",l:"materia-trancas-medicina-bolivia.html"}
+   ],
    "Congresso":[
     {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",f:"Congresso Nacional; TCU; CNM",d:"Derrubada do veto de Lula permite que municípios de até 65 mil habitantes recebam novos recursos sem comprovar prestações de contas anteriores. Análise política.",l:"materia-municipios-65mil.html"},
     {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",f:"TSE; Câmara dos Deputados; UOL; Estado de Minas; InfoMoney; Correio Braziliense",d:"Deputado passou de R$ 36,8 mil em bens declarados em 2022 para quase R$ 3,9 milhões em 2026. Veja o que dizem os dados e a explicação dele.",l:"materia-nikolas-patrimonio.html"},
@@ -36,6 +40,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Jovem precisa desfazer tranças para realizar prova de Medicina na Bolívia e recebe ajuda de outras mães",c:"Educação",data:"2026-12-21",img:"foto-trancas-umsa.jpg",href:"materia-trancas-medicina-bolivia.html"},
    {t:"Congresso enfraquece fiscalização e abre brecha para corrupção e clientelismo nos pequenos municípios",c:"Política",data:"2026-12-20",img:"foto-mun-plen.jpg",href:"materia-municipios-65mil.html"},
    {t:"Bens declarados por Nikolas Ferreira crescem mais de 10.400% em quatro anos",c:"Política",data:"2026-12-20",img:"foto-nikolas-patrimonio.jpg",href:"materia-nikolas-patrimonio.html"},
    {t:"Baleia Rossi, Nikolas Ferreira e Flávio Bolsonaro apoiam medida que reduz FGTS de jovens trabalhadores",c:"Trabalho e Direitos",data:"2026-12-20",img:"foto-fgts-baleia.jpg",href:"materia-fgts-primeiro-emprego.html"},
