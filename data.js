@@ -6,6 +6,8 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"PCC avança sobre prefeituras e utiliza licitações públicas para lavar dinheiro, alerta Abin",n:"Nº 15",c:"Fiscalização",data:"2026-12-22",img:"pagina-15-pcc.jpg",l:"materia-pcc-licitacoes-abin.html",d:"Relatório da Agência Brasileira de Inteligência aponta o avanço do crime organizado sobre a administração pública. Nesta terça-feira (22), operação do Gaeco também teve como alvo integrantes suspeitos da facção em Franca e região."},
+  {t:"Flávio Bolsonaro foi relator do projeto original que reduz o FGTS de jovens trabalhadores",n:"Nº 14",c:"Trabalho e Direitos",data:"2026-12-22",img:"pagina-14-flavio.jpg",l:"materia-flavio-bolsonaro-fgts.html",d:"Senador apresentou parecer favorável à proposta em 2019 e, sete anos depois, votou pela derrubada do veto presidencial que barrava a medida."},
   {t:"Compra emergencial de R$ 735 mil em seringas e agulhas da gestão Ricardo Silva vai parar no Tribunal de Contas",n:"Nº 13",c:"Ribeirão Preto",data:"2026-12-21",img:"pagina-13-seringas.jpg",l:"materia-seringas-tce.html",d:"Documentos oficiais da Prefeitura de Ribeirão Preto apresentam divergências nos quantitativos e levantam questionamentos sobre o planejamento da Secretaria Municipal de Saúde."},
   {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo",n:"Nº 12",c:"Política",data:"2026-12-21",img:"pagina-12-emendas.jpg",l:"materia-emendas-pix-festas.html",d:"Recursos públicos financiam cachês de artistas e estruturas de eventos, enquanto órgãos de fiscalização apontam fragilidades no controle das emendas parlamentares."},
   {t:"Agentes de trânsito ameaçam greve no Natal por melhores condições de trabalho",n:"Nº 11",c:"Trabalho e Direitos",data:"2026-12-21",img:"pagina-11-agentes.jpg",l:"materia-agentes-transito-greve.html",d:"Trabalhadores da RP Mobi reivindicam a implantação da escala 5x2, com dois dias de descanso semanal, sem alteração da carga horária de 36 horas."},
@@ -22,6 +24,14 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 22 de dezembro",data:"2026-12-22",video:"",secoes:{
+   "Fiscalização":[
+    {t:"PCC avança sobre prefeituras e utiliza licitações públicas para lavar dinheiro, alerta Abin",f:"Abin; Metrópoles; Folha; PMESP",d:"Relatório da Agência Brasileira de Inteligência aponta o avanço do crime organizado sobre a administração pública. Nesta terça-feira (22), operação do Gaeco também teve como alvo integrantes suspeitos da facção em Franca e região.",l:"materia-pcc-licitacoes-abin.html"}
+   ],
+   "Trabalho e Direitos":[
+    {t:"Flávio Bolsonaro foi relator do projeto original que reduz o FGTS de jovens trabalhadores",f:"Senado Federal; Congresso Nacional",d:"Senador apresentou parecer favorável à proposta em 2019 e, sete anos depois, votou pela derrubada do veto presidencial que barrava a medida.",l:"materia-flavio-bolsonaro-fgts.html"}
+   ]
+  }},
   {titulo:"Edição de 21 de dezembro",data:"2026-12-21",video:"",secoes:{
    "Congresso":[
     {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo em meio a alertas do TCU",f:"Folha de S.Paulo; TCU; Transferegov",d:"Levantamento da Folha mostra R$ 8,1 milhões em emendas Pix para festas de Natal e Réveillon em 2026. TCU já apontou irregularidades em auditorias de anos anteriores.",l:"materia-emendas-pix-festas.html"}
@@ -58,6 +68,8 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"PCC avança sobre prefeituras e utiliza licitações públicas para lavar dinheiro, alerta Abin",c:"Fiscalização",data:"2026-12-22",img:"foto-pcc-dinheiro.jpg",href:"materia-pcc-licitacoes-abin.html"},
+   {t:"Flávio Bolsonaro foi relator do projeto original que reduz o FGTS de jovens trabalhadores",c:"Trabalho e Direitos",data:"2026-12-22",img:"foto-flavio-comissao.jpg",href:"materia-flavio-bolsonaro-fgts.html"},
    {t:"Compra emergencial de R$ 735 mil em seringas e agulhas da gestão Ricardo Silva vai parar no Tribunal de Contas",c:"Ribeirão Preto",data:"2026-12-21",img:"foto-seringas-prefeito.jpg",href:"materia-seringas-tce.html"},
    {t:"Congresso destina R$ 8,1 milhões em emendas Pix para festas de Natal e Ano-Novo em meio a alertas do TCU",c:"Política",data:"2026-12-21",img:"foto-emendas-congresso.jpg",href:"materia-emendas-pix-festas.html"},
    {t:"Agentes de trânsito de Ribeirão Preto ameaçam entrar em greve no Natal por melhores condições de trabalho",c:"Trabalho e Direitos",data:"2026-12-21",img:"foto-agentes-transito-rpmobi.jpg",href:"materia-agentes-transito-greve.html"},
