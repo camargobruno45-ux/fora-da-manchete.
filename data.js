@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Câmara aprova R$ 6,2 milhões para COHAB em uma semana, apesar de parecer apontar falta de informações",n:"Nº 17",c:"Ribeirão Preto",data:"2026-12-23",img:"pagina-17-cohab.jpg",l:"materia-cohab-repasse.html",d:"Projeto de Ricardo Silva recebeu parecer favorável da Comissão de Finanças, presidida por Matheus Moreno. Balanço da companhia revela patrimônio líquido negativo de R$ 150,9 milhões e sucessivos prejuízos."},
   {t:"Após autorização de R$ 24 milhões, Ricardo Silva pede mais R$ 6,5 milhões para cobrir insuficiência financeira do IPM",n:"Nº 16",c:"Ribeirão Preto",data:"2026-12-23",img:"pagina-16-ipm.jpg",l:"materia-ipm-aporte.html",d:"Novo pedido eleva para R$ 30,5 milhões o montante potencial dos dois aportes solicitados em dezembro. Tribunal de Contas já apontou problemas relacionados à sustentabilidade da previdência municipal."},
   {t:"PCC avança sobre prefeituras e utiliza licitações públicas para lavar dinheiro, alerta Abin",n:"Nº 15",c:"Fiscalização",data:"2026-12-22",img:"pagina-15-pcc.jpg",l:"materia-pcc-licitacoes-abin.html",d:"Relatório da Agência Brasileira de Inteligência aponta o avanço do crime organizado sobre a administração pública. Nesta terça-feira (22), operação do Gaeco também teve como alvo integrantes suspeitos da facção em Franca e região."},
   {t:"Flávio Bolsonaro foi relator do projeto original que reduz o FGTS de jovens trabalhadores",n:"Nº 14",c:"Trabalho e Direitos",data:"2026-12-22",img:"pagina-14-flavio.jpg",l:"materia-flavio-bolsonaro-fgts.html",d:"Senador apresentou parecer favorável à proposta em 2019 e, sete anos depois, votou pela derrubada do veto presidencial que barrava a medida."},
@@ -27,6 +28,7 @@ window.SITE={
  edicoes:[
   {titulo:"Edição de 23 de dezembro",data:"2026-12-23",video:"",secoes:{
    "Ribeirão Preto":[
+    {t:"Câmara aprova R$ 6,2 milhões para COHAB em uma semana, apesar de parecer apontar falta de informações",f:"PL 404/2026; COHAB-RP",d:"Projeto de Ricardo Silva recebeu parecer favorável da Comissão de Finanças, presidida por Matheus Moreno. Balanço da companhia revela patrimônio líquido negativo de R$ 150,9 milhões e sucessivos prejuízos.",l:"materia-cohab-repasse.html"},
     {t:"Após autorização de R$ 24 milhões, Ricardo Silva pede mais R$ 6,5 milhões para cobrir insuficiência financeira do IPM",f:"PL 422/2026; TCE-SP; IPM",d:"Novo pedido eleva para R$ 30,5 milhões o montante potencial dos dois aportes solicitados em dezembro. Tribunal de Contas já apontou problemas relacionados à sustentabilidade da previdência municipal.",l:"materia-ipm-aporte.html"}
    ]
   }},
@@ -74,6 +76,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Câmara aprova R$ 6,2 milhões para COHAB em uma semana, apesar de parecer apontar falta de informações",c:"Ribeirão Preto",data:"2026-12-23",img:"foto-cohab-sede.jpg",href:"materia-cohab-repasse.html"},
    {t:"Após autorização de R$ 24 milhões, Ricardo Silva pede mais R$ 6,5 milhões para cobrir insuficiência financeira do IPM",c:"Ribeirão Preto",data:"2026-12-23",img:"foto-ipm-prefeito.jpg",href:"materia-ipm-aporte.html"},
    {t:"PCC avança sobre prefeituras e utiliza licitações públicas para lavar dinheiro, alerta Abin",c:"Fiscalização",data:"2026-12-22",img:"foto-pcc-dinheiro.jpg",href:"materia-pcc-licitacoes-abin.html"},
    {t:"Flávio Bolsonaro foi relator do projeto original que reduz o FGTS de jovens trabalhadores",c:"Trabalho e Direitos",data:"2026-12-22",img:"foto-flavio-comissao.jpg",href:"materia-flavio-bolsonaro-fgts.html"},
